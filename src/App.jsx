@@ -15,6 +15,7 @@ function App() {
         <Route path="/products/:id" element={<ProductDetailPage />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
+      
     </>
   );
 }
